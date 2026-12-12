@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.env
+.DS_Store
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pth
+*.onnx
