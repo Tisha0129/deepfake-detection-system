@@ -149,3 +149,7 @@ async def predict_video_endpoint(file: UploadFile = File(...)):
 
     finally:
         path.unlink(missing_ok=True)
+
+@app.api_route("/", methods=["GET", "HEAD"])
+async def home():
+    return {"message": "Deepfake Detection API is running"}
