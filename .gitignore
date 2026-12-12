@@ -11,4 +11,4 @@ dist/
 *.avi
 *.mkv
 *.pth
-*.onnx
+
